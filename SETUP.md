@@ -4,7 +4,7 @@ The fastest path is to open this repo in Claude Code and run `/setup` — it wal
 
 ## Prerequisites
 
-- Node 22.12+ (`.nvmrc` says 20 but `package.json` engines requires 22+ — use 22)
+- Node 24.22.1 (`nvm install && nvm use` uses the version in `.nvmrc`). Supported security-patched releases: 22.23.4+, 24.22.1+, or 26.12.1+ within their respective major versions.
 - pnpm
 - A Sanity account (free) — https://sanity.io
 - Optional: Vercel account if you'll deploy
