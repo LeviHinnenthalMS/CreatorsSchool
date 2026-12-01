@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "src/ui/footer/index.tsx"
+        ],
+        "createdAt": "2026-12-01T08:30:52.237Z",
+        "reason": "Existing footer logo is sourced from a Sanity-managed image and rendered only when logoImage exists; code verifies the conditional rendering."
+      }
+    ]
+  }
+}

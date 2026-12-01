@@ -144,11 +144,10 @@ export default async function Footer() {
 					<a
 						href="https://www.mustard-seed.de/?utm_source=creators-school&utm_medium=footer&utm_campaign=credit"
 						target="_blank"
-						rel="noopener"
+						rel="noopener noreferrer"
 						aria-label="MustardSeed"
 						className="opacity-70 transition-opacity hover:opacity-100"
 					>
-						{/* eslint-disable-next-line @next/next/no-img-element */}
 						<img
 							src="/mustardseed.svg"
 							alt="MustardSeed"
